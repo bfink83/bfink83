@@ -1,6 +1,6 @@
 # Hi, I'm Bailey
 
-I build apps and data projects, mostly in Python and JavaScript. A lot of them start with sports or something I want to use myself.
+I build apps and data projects, mostly in Python and JavaScript.
 
 ### Featured projects
 
